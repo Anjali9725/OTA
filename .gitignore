@@ -1,0 +1,10 @@
+# Ignore LTspice libraries and symbols
+*.lib
+cmosn.asy
+cmosp.asy
+
+# Ignore LTspice simulation outputs and logs
+*.raw
+*.op.raw
+*.log
+*.net
